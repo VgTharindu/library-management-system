@@ -1,0 +1,15 @@
+# Uploaded user files (keep folder, ignore contents)
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Debug logs
+*.log
+upload_debug.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
