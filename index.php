@@ -66,7 +66,7 @@
     <div class="row g-4">
       <div class="col-md-4"><img class="img-fluid feature-img" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600"></div>
       <div class="col-md-4"><img class="img-fluid feature-img" src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600"></div>
-      <div class="col-md-4"><img class="img-fluid feature-img" src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=600"></div>
+      <div class="col-md-4"><img class="img-fluid feature-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600"></div>
     </div>
   </div>
 </section>
