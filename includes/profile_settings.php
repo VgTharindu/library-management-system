@@ -1,3 +1,4 @@
+// includes/profile_settings.php
 <?php
 // Shared settings logic. The including page must define $menu and set $pageTitle.
 require_once __DIR__ . '/auth.php';
