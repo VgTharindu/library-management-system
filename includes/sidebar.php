@@ -1,3 +1,4 @@
+// includes/sidebar.php
 <?php
 // $menu is defined by each portal page before including this file.
 // Example: $menu = [['dashboard.php','speedometer2','Dashboard'], ...];

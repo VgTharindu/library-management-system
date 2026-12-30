@@ -1,3 +1,4 @@
+// includes/header.php
 <?php require_once __DIR__ . '/auth.php'; $u = current_user(); ?>
 <!DOCTYPE html>
 <html lang="en">
